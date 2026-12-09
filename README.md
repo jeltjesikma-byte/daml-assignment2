@@ -51,7 +51,7 @@ If you would grow great and stately,
 
 You must try to walk sedately.
 
----
+--
 
 You must still be bright and quiet, 
 
