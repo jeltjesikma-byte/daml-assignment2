@@ -42,24 +42,40 @@ The main disagreements concerned the distinction between curiosity and imaginati
 The revised guidelines made the annotation process easier in some cases, as the intended label was immediately clear. For example,  ***Good and Bad Children*** was clearly about obedience, as it emphasises good behaviour, discipline and following expectations.
 
 Good and Bad Children
+
 "CHILDREN, you are very little, 
+
 And your bones are very brittle; 
+
 If you would grow great and stately, 
+
 You must try to walk sedately.
 
+
 You must still be bright and quiet, 
+
 And content with simple diet; 
+
 And remain, through all bewild'ring, 
+
 Innocent and honest children.
 
+
 Happy hearts and happy faces, 
+
 Happy play in grassy places— 
+
 That was how, in ancient ages, 
+
 Children grew to kings and sages.
 
+
 But the unkind and the unruly,
+
 And the sort who eat unduly,
+
 They must never hope for glory— 
+
 Theirs is quite a different story!"
 
 However, other poems remained difficult to classify, suggesting that the five categories might not cover all the themes in the collection. For example, ***Winter-Time*** was labelled as imagination because of its figurative language, such as describing the sun as a sleepy-head. However, the poem mainly describes everyday experiences during winter rather than expressing a clear underlying value. This suggests that additional categories might be needed to capture the full range of themes in the collection.
