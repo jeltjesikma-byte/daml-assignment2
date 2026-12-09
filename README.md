@@ -51,7 +51,7 @@ If you would grow great and stately,
 
 You must try to walk sedately.
 
-
+---
 
 You must still be bright and quiet, 
 
@@ -61,7 +61,7 @@ And remain, through all bewild'ring,
 
 Innocent and honest children.
 
-
+---
 
 Happy hearts and happy faces, 
 
@@ -71,7 +71,7 @@ That was how, in ancient ages,
 
 Children grew to kings and sages.
 
-
+---
 
 But the unkind and the unruly,
 
@@ -91,7 +91,7 @@ Blinks but an hour or two; and then,
 
 A blood-red orange, sets again.
 
-
+---
 
 Before the stars have left the skies, 
 
@@ -101,7 +101,7 @@ And shivering in my nakedness,
 
 By the cold candle, bathe and dress.
 
-
+---
 
 Close by the jolly fire I sit 
 
@@ -111,7 +111,7 @@ Or with a reindeer-sled, explore
 
 The colder countries round the door.
 
-
+---
 
 When to go out, my nurse doth wrap 
 
