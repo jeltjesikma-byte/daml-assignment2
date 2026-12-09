@@ -51,6 +51,7 @@ If you would grow great and stately,
 
 You must try to walk sedately.
 
+-
 
 You must still be bright and quiet, 
 
@@ -60,6 +61,7 @@ And remain, through all bewild'ring,
 
 Innocent and honest children.
 
+-
 
 Happy hearts and happy faces, 
 
@@ -69,6 +71,7 @@ That was how, in ancient ages,
 
 Children grew to kings and sages.
 
+-
 
 But the unkind and the unruly,
 
@@ -81,23 +84,41 @@ Theirs is quite a different story!"
 However, other poems remained difficult to classify, suggesting that the five categories might not cover all the themes in the collection. For example, ***Winter-Time*** was labelled as imagination because of its figurative language, such as describing the sun as a sleepy-head. However, the poem mainly describes everyday experiences during winter rather than expressing a clear underlying value. This suggests that additional categories might be needed to capture the full range of themes in the collection.
 
 "LATE lies the wintry sun a-bed, 
+
 A frosty, fiery sleepy-head; 
+
 Blinks but an hour or two; and then, 
+
 A blood-red orange, sets again.
 
+-
+
 Before the stars have left the skies, 
+
 At morning in the dark I rise; 
+
 And shivering in my nakedness, 
+
 By the cold candle, bathe and dress.
 
+-
+
 Close by the jolly fire I sit 
+
 To warm my frozen bones a bit; 
+
 Or with a reindeer-sled, explore 
+
 The colder countries round the door.
 
+-
+
 When to go out, my nurse doth wrap 
+
 Me in my comforter and cap: 
+
 The cold wind burns my face, and blows 
+
 Its frosty pepper up my nose."
 
 ### Classmate information and AI use
