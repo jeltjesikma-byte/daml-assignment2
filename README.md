@@ -24,7 +24,9 @@ Section 1 also acknowledges that Wikimedia provides infrastructure that allows u
 Therefore, scraping the selected Wikisource pages is allowed, provided that requests are made responsibly and do not disrupt or overload the website.
 
 ### Scraping
-The
+I scraped all individual text pages linked from the main page of A Child's Garden of Verses by Robert Louis Stevenson on English Wikisource. This includes all the poems in the collection as well as the six additional texts listed under Envoys at the end of the book.
+
+The scraped texts still contain \n characters to indicate line breaks. These have intentionally been preserved because the line structure is an important characteristic of poetry and affects how the poems are read and interpreted. Therefore, the line breaks have not been removed during text cleaning.
 
 ### The annotation task
 All paintings displayed in the Gallery of Honour were included, except for *De Gouden Leeuw op het IJ voor Amsterdam* by Willem van de Velde (II), dating from 1686, because no digital image was available.
