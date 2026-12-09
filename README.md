@@ -5,15 +5,15 @@
 ### Permission
 The website used for this project is https://en.wikisource.org/wiki/. According to its robots.txt, ordinary article pages are allowed for general web crawlers (User-agent: *). The quotations are:
 
->User-agent: *
+User-agent: *
 
->>Disallow: /w/
+Disallow: /w/
 
->>Disallow: /api/
+Disallow: /api/
 
->>Disallow: /trap/
+Disallow: /trap/
 
->>Disallow: /wiki/Special:
+Disallow: /wiki/Special:
 
 The pages scraped in this project use the /wiki/ path and do not fall under these disallowed paths.
 
@@ -25,7 +25,7 @@ Furthermore, Wikimedia's Terms of Use, Section 4 prohibit automated activities t
 
 Section 1 also acknowledges that Wikimedia provides infrastructure that allows users to programmatically interact with and reuse content through APIs.
 
-Therefore, scraping the selected Wikisource pages is permitted, provided that requests are made responsibly and do not disrupt or overload the website.
+Therefore, scraping the selected Wikisource pages is allowed, provided that requests are made responsibly and do not disrupt or overload the website.
 
 ### Scraping
 The
