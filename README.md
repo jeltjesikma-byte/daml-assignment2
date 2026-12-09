@@ -5,7 +5,7 @@
 ### Permission
 The website used for this project is https://en.wikisource.org/wiki/. According to its robots.txt, ordinary article pages are allowed for general web crawlers (User-agent: *). The quotations are:
 
-*User-agent: "**
+*User-agent:**
 
 - *Disallow: /w/*
 - *Disallow: /api/*
